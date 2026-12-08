@@ -1,0 +1,24 @@
+==================================================
+       SYSTEM INFORMATION REPORT
+Name: Harshit Kumar | Roll No: 2601010062
+Date: Tue Dec  8 12:40:12 UTC 2026
+==================================================
+
+--- CPU Information ---
+CPU Model:                               12th Gen Intel(R) Core(TM) i5-1235U
+Number of Cores: 12
+
+--- Memory Information ---
+               total        used        free      shared  buff/cache   available
+Mem:           7.6Gi       549Mi       6.7Gi       4.1Mi       512Mi       7.1Gi
+Swap:          2.0Gi          0B       2.0Gi
+
+--- Top 3 Processes by CPU Usage ---
+    PID COMMAND         %CPU
+      1 systemd          0.9
+    156 networkd-dispat  0.3
+     91 systemd-udevd    0.3
+
+==================================================
+Report generated successfully.
+==================================================
